@@ -1,0 +1,5 @@
+mode_name,operator,physical_strain,wave_speed_m_s,impedance_ohm,boundary_behavior,shield_penetration,governing_equation
+Volumetric Strain,div E,Compression (-) to Rarefaction (+) Slope,299792458.0,376.7303136668699,Blocked by bound standing waves until dielectric breakdown,Zero (absorbed by surface bound dipole polarization),div E = -rho_strain / epsilon_A
+Lattice Torsion,curl B,Rotational Twist / Inertial Vortex Loops,299792458.0,376.7303136668699,Passes freely; couples selectively to aligned spin/vortex domains,Frequency-dependent skin depth delta_T = sqrt(2 / (mu_A * sigma * omega)),curl B = mu_A * J + mu_A * epsilon_A * dE/dt
+Longitudinal Momentum Pulse,-div A,Converging Lattice Momentum (Push-Pull Wave),299792458.0,376.7303136668699,Penetrates transverse conductive shields; excites radial cavity nodes,High penetration (decoupled from transverse surface eddy currents),-div A = (1 / c_A^2) * dphi/dt
+Bulk Pressure Flow,-grad P_grav,Steady High-to-Low Medium Flow & Refractive Index Gradient,299792458.0,376.7303136668699,Universal entrainment; affects all standing-wave cavities equally,Infinite (unshieldable bulk medium flow),-grad P_grav = rho_A * g
