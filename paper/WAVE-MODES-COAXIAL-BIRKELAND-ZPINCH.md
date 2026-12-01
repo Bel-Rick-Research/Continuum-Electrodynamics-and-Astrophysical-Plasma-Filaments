@@ -4,8 +4,8 @@
 
 **Classification:** Theoretical Physics, Continuum Electrodynamics, Plasma Astrophysics  
 **Author:** Rick Drayson  
-**Date:** 1 December 2026 (Version 1.0)  
-**Status:** Foundational continuum mechanics. Formulates the four fundamental deformations of the 3D dielectric lattice, coupling mechanics with standing-wave matter, Poynting energy propagation outside conductors, self-organizing fractal coaxial Birkeland currents, and the Z-pinch boundary collapse.
+**Date:** 1 December 2026 (Version 1.1)  
+**Status:** Foundational continuum mechanics (Revision 1.1: Added Convention vs. Physical Interpretation analysis and experimental anchors for the longitudinal momentum mode). Formulates the four fundamental deformations of the 3D dielectric lattice, coupling mechanics with standing-wave matter, Poynting energy propagation outside conductors, self-organizing fractal coaxial Birkeland currents, and the Z-pinch boundary collapse.
 
 ---
 
@@ -62,7 +62,21 @@ The divergence of the electric field ($\nabla \cdot \mathbf{E}$) measures static
 
 An electric field $\mathbf{E} = -\nabla \phi - \frac{\partial \mathbf{A}}{\partial t}$ is therefore not an abstract vector floating in empty space; it is the spatial pressure slope spanning from a compressed ($-$) pile-up down into a rarefied ($+$) deficit. Voltage measures the steepness of this strain gradient, while electric current is the dynamic collapse and relaxation of that pent-up lattice compression once a low-impedance path opens.
 
-### 1.2 Rotational Inertia: Lattice Torsion ($\nabla \times \mathbf{B}$)
+### 1.2 Convention vs. Physical Interpretation of Charge Polarity
+
+To avoid any ambiguity regarding engineering practice or experimental measurement, a crucial distinction must be drawn between mathematical sign convention and physical medium mechanics:
+
+The compression/rarefaction assignment proposed here is not a redefinition of charge sign, nor a modification of Maxwell's equations, circuit laws, semiconductor behavior, electrochemistry, or observed electrical phenomena. Positive and negative charge labels remain exactly as conventionally defined across all operational physics and electrical engineering. The proposal concerns only the underlying mechanical interpretation of what those signs represent within the continuum lattice.
+
+Operationally, the conventional sign convention remains entirely untouched:
+- **Coulomb's Law and Gauss's Law:** The electrostatic force equation $\mathbf{F} = q\mathbf{E}$ and the field divergence $\nabla \cdot \mathbf{E} = \rho / \varepsilon_0$ yield identical numerical forces, potentials, and boundary conditions. In the lattice continuum, the algebraic sign $q = -e$ indicates a region of concentrated standing-wave density (high medium pressure), whereas $q = +e$ indicates an exposed core tension well (depleted medium pressure). The relative gradient $-\nabla \phi$ driving carrier motion from negative to positive terminals is mathematically identical to conventional electron flow.
+- **Circuit Analysis and Ohm's Law:** Kirchhoff's Voltage and Current Laws ($V = IR$, $\sum I = 0$, $\sum V = 0$), nodal equations, and complex AC impedance matrices are completely preserved. A battery's negative cathode remains the source of mobile carrier emission, and the positive anode remains the terminal sink.
+- **Semiconductor and Solid-State Physics:** Band theory, $p$-$n$ junction depletion regions, hole conduction, and Fermi levels operate without modification. A valence "hole" is conventionally treated as a mobile positive pseudo-carrier; in the lattice continuum, it represents a mobile rarefaction node (a missing localized compression vortex) propagating against the compressed electron background.
+- **Electrochemistry and Faraday's Laws:** Anions migrate to the anode and cations to the cathode according to standard valence and stoichiometry. The chemical reduction-oxidation potentials remain quantitatively identical.
+
+The distinction between convention and physical interpretation is analogous to the historical transition from the caloric fluid model of heat to the kinetic theory of gases. The adoption of kinetic theory did not alter the measured heat capacities, thermal conductivities, or boiling points of substances; it replaced an unobservable weightless fluid with the mechanical kinetic motion of atoms. Similarly, recognizing that negative charge corresponds to lattice compression and positive charge to lattice rarefaction changes zero operational formulas, but eliminates the conceptual abstraction of "two opposing types of mystical fluid" in favor of a single continuous elastic medium undergoing localized compression or structural tension.
+
+### 1.3 Rotational Inertia: Lattice Torsion ($\nabla \times \mathbf{B}$)
 
 Whereas $\mathbf{E}$ represents linear compression and stretching, the magnetic field ($\mathbf{B} = \nabla \times \mathbf{A}$) represents rotational twist (torsion) within the lattice itself. Whenever a compression gradient moves or collapses, the rotational inertia of the surrounding medium resists sudden shear, curling into closed azimuthal vortex loops around the axis of flow:
 $$\nabla \times \mathbf{B} = \mu_A \mathbf{J} + \mu_A \varepsilon_A \frac{\partial \mathbf{E}}{\partial t}$$
@@ -70,14 +84,29 @@ $$\nabla \times \mathbf{B} = \mu_A \mathbf{J} + \mu_A \varepsilon_A \frac{\parti
 Because a continuous elastic lattice cannot terminate a twist abruptly in mid-space, torsional loops must always close upon themselves, giving rise directly to the solenoidal constraint:
 $$\nabla \cdot \mathbf{B} = 0$$
 
-### 1.3 Longitudinal Momentum Pulses ($-\nabla \cdot \mathbf{A}$)
+### 1.4 Longitudinal Momentum Pulses ($-\nabla \cdot \mathbf{A}$)
 
 In standard textbook treatments, the magnetic vector potential $\mathbf{A}$ is routinely stripped of physical meaning through arbitrary gauge choices ($\nabla \cdot \mathbf{A} = 0$). In a real 3D mechanical medium, however, $\mathbf{A}$ represents the local linear momentum density (drift velocity) of the lattice itself. Taking the negative divergence ($-\nabla \cdot \mathbf{A}$) measures the net rate at which lattice momentum converges into a volume—producing bulk longitudinal compression:
 $$-\nabla \cdot \mathbf{A} = \frac{1}{c_A^2}\frac{\partial \phi}{\partial t}$$
 
 Unlike transverse electromagnetic waves ($\mathbf{E} \perp \mathbf{B}$), which shear the medium sideways and reflect off conductive boundaries, a non-zero $-\nabla \cdot \mathbf{A}$ launches a purely longitudinal push–pull pressure wave along the direction of travel, capable of penetrating conductive shields and exciting internal radial modes inside bound standing waves.
 
-### 1.4 Universal Bulk Pressure Flow: Gravity ($-\nabla P_{\text{grav}}$)
+### 1.5 Concrete Experimental Anchor: Physical Necessity of the Longitudinal Mode
+
+A longitudinal mode is introduced not as an additional degree of freedom, but as the mechanical interpretation of converging lattice momentum required to account for observed compressional wave phenomena that cannot be described solely by transverse torsional modes.
+
+In classical Maxwell-Heaviside electrodynamics, source-free radiation is restricted entirely to transverse plane waves where $\mathbf{E} \perp \mathbf{B} \perp \mathbf{k}$, enforcing $\nabla \cdot \mathbf{A} = 0$ as a mathematical gauge convenience. However, this transverse-only restriction encounters acute physical failures when confronted with rapid pulsed discharges and boundary penetration experiments:
+
+1. **Anomalous Axial Wire Ruptures (Ampère Longitudinal Tension):**
+   In high-current pulsed wire-explosion experiments (conducted systematically by Graneau, Nasilowski, and modern pulsed-power laboratories), thin metallic wires subjected to sub-microsecond capacitor bank discharges consistently fracture transversely into discrete solid segments ("beads") before significant thermal vaporization occurs. The standard Lorentz force $\mathbf{F} = q(\mathbf{v} \times \mathbf{B})$ predicts purely inward radial pinch compression ($B_\theta$) and zero axial force along the conductor length ($F_z \equiv 0$). It is physically incapable of causing tensile fracture along the wire axis. The observed brittle tensile fragmentation requires a strong axial tension gradient along the current flow, corresponding directly to the longitudinal lattice momentum divergence $-\nabla(\mathbf{v} \cdot \mathbf{A}) \propto \partial_t \mathbf{A}_\parallel$.
+2. **Shielded Electro-Acoustic Impulse Penetration:**
+   When a rapid high-voltage discharge or spark breakdown occurs inside a continuous, seamless metallic Faraday shield, transverse electromagnetic waves (Mode 2) are attenuated exponentially by induced surface eddy currents ($\nabla \times \mathbf{B} \neq 0$) according to the skin depth $\delta_T = \sqrt{2/(\mu_A \sigma \omega)}$ (typically exceeding $100\text{ dB}$ attenuation at radio frequencies). Yet shielded electro-acoustic sensors outside the cage routinely register sharp, unattenuated longitudinal impulse signals coincident with the discharge. Because the longitudinal mode has identically zero magnetic curl ($\nabla \times \mathbf{B} \equiv 0$), it induces zero opposing surface eddy currents in the metallic shield. The pulse propagates directly through the lattice of the conductor, attenuated only by the mechanical acoustic boundary impedance mismatch:
+   $$\mathcal{T}_{\text{long}} = \frac{4 Z_A Z_{\text{metal}}}{(Z_A + Z_{\text{metal}})^2}$$
+   rather than the exponential electromagnetic skin effect.
+
+These experimental anomalies demonstrate that the longitudinal momentum pulse $-\nabla \cdot \mathbf{A}$ is not a mathematical artifact or redundant gauge freedom, but an indispensable physical mechanism of momentum conservation in a continuous 3D elastic medium.
+
+### 1.6 Universal Bulk Pressure Flow: Gravity ($-\nabla P_{\text{grav}}$)
 
 The fourth deformation is not an internal oscillatory shear or localized dipole strain, but a steady, large-scale bulk pressure gradient ($-\nabla P_{\text{grav}}$) flowing from high pressure to low pressure across the medium:
 $$\mathbf{g} = -\frac{1}{\rho_A}\nabla P_{\text{grav}}$$
