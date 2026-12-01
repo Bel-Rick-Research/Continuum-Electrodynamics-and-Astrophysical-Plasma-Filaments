@@ -4,8 +4,8 @@
 
 **Classification:** Theoretical Physics, Continuum Electrodynamics, Plasma Astrophysics  
 **Author:** Rick Drayson  
-**Date:** 1 December 2026 (Version 1.2)  
-**Status:** Foundational continuum mechanics (Revision 1.2: Added Section 7 with 6 definitive, falsifiable empirical predictions and laboratory challenge protocols). Formulates the four fundamental deformations of the 3D dielectric lattice, coupling mechanics with standing-wave matter, Poynting energy propagation outside conductors, self-organizing fractal coaxial Birkeland currents, dynamic Z-pinch boundary collapse, and empirical falsification criteria.
+**Date:** 1 December 2026 (Version 1.3)  
+**Status:** Foundational continuum mechanics (Revision 1.3: Expanded complete 6-mode continuum lattice symmetry; added PRED-07 and PRED-08; refined consensus comparisons and experimental challenge protocols). Formulates the fundamental deformations of the 3D dielectric lattice, coupling mechanics with standing-wave matter, Poynting energy propagation outside conductors, self-organizing fractal coaxial Birkeland currents, dynamic Z-pinch boundary collapse, and empirical falsification criteria.
 
 ---
 
@@ -118,14 +118,20 @@ $$Z_A = \sqrt{\frac{\mu_A(\mathbf{x})}{\varepsilon_A(\mathbf{x})}} \equiv Z_0 \a
 
 Because every material particle is a localized standing wave composed of the lattice itself, a bulk pressure flow carries every standing wave with it equally. Whereas electric gradients can be blocked by bound insulators and magnetic torsion couples selectively to resonant topologies, bulk pressure flow admits no shielding and no exceptions.
 
-### Table 1: Four Fundamental Deformations of the 3D Continuum Lattice
+### 1.7 Complete Six-Mode Continuum Lattice Symmetry
 
-| Lattice Deformation | Mathematical Operator | 3D Mechanical Action | Coupling Behavior With Matter |
-|:---|:---:|:---|:---|
-| **Volumetric Strain** | $\nabla \cdot \mathbf{E}$ | Compression ($-$) to rarefaction ($+$) slope | Blocked by bound standing waves until dielectric breakdown |
-| **Lattice Torsion** | $\nabla \times \mathbf{B}$ | Closed rotational twist / inertial vortex | Passes freely; couples selectively to resonant spin/vortex modes |
-| **Longitudinal Pulse** | $-\nabla \cdot \mathbf{A}$ | Converging lattice momentum (push–pull wave) | Penetrates transverse shields; excites radial cavity modes |
-| **Bulk Pressure Flow** | $-\nabla P_{\text{grav}}$ | Steady high-to-low medium flow & $n(\mathbf{x})$ gradient | Universal entrainment; affects every standing wave equally |
+The four deformation categories manifest dynamically as six distinct physical wave and strain modes through a strict 3D continuum mechanical symmetry—three compressional modes and three rotational/torsional modes:
+
+### Table 1: Six Fundamental Modes of the 3D Continuum Lattice
+
+| Branch | # | Mode Name | 3D Mechanical Action | Operator / Governing Relation | Coupling Behavior With Matter |
+|:---|:---:|:---|:---|:---:|:---|
+| **Compressional** | 1 | **Static Volumetric Strain** | Localized compression ($-$) to rarefaction ($+$) tension slope | $\nabla \cdot \mathbf{E} = -\rho / \varepsilon_A$ | Blocked by bound standing waves until dielectric breakdown |
+| | 2 | **Dynamic Longitudinal Compression** | Push–pull pressure wave along propagation axis ($\mathbf{k} \parallel \delta\mathbf{A}$) | $-\nabla \cdot \mathbf{A} = \frac{1}{c_A^2}\frac{\partial \phi}{\partial t}$ | Penetrates transverse shields; excites radial cavity modes |
+| | 3 | **Steady Bulk Pressure Flow** | Hydrostatic high-to-low medium flow & $n(\mathbf{x})$ gradient (Gravity) | $-\nabla P_{\text{grav}} = \rho_A \mathbf{g}$ | Universal entrainment; affects every standing wave equally |
+| **Rotational / Shear** | 4 | **Static Lattice Torsion** | Closed rotational vortex twist around steady flow or spin axes | $\mathbf{B} = \nabla \times \mathbf{A}$, $\nabla \cdot \mathbf{B} = 0$ | Passes freely; couples selectively to resonant spin/vortex modes |
+| | 5 | **Dynamic Transverse Shear Wave** | Orthogonal electric shear & magnetic twist wave ($\mathbf{E} \perp \mathbf{B} \perp \mathbf{k}$) | $\nabla \times \mathbf{B} = \mu_A \varepsilon_A \frac{\partial \mathbf{E}}{\partial t}$ | Glides along dielectric boundaries (Poynting flux); reflects off conductors |
+| | 6 | **Dynamic Helical / Torsional Twist** | Rotational twist wave propagating along vortex axis ($\nabla \times \mathbf{B} = \alpha \mathbf{B}$) | $\frac{\partial^2 \theta}{\partial t^2} = v_{\text{torsion}}^2 \frac{\partial^2 \theta}{\partial z^2}$ | Self-organizes into force-free Taylor Bessel columns & cosmic filaments |
 
 ---
 
@@ -378,20 +384,22 @@ To ensure epistemic rigor, the mechanical lattice framework must not merely offe
 
 | # | Phenomenon / Observable | Continuum Lattice Prediction & Formula | Consensus Expectation | Falsification Criterion (Model Break) |
 |:--|:---|:---|:---|:---|
-| **PRED-01** | Mode 3 Longitudinal Faraday Cage Penetration | $-\nabla \cdot \mathbf{A} = \frac{1}{c_A^2}\partial_t \phi$; $\nabla \times \mathbf{B} \equiv 0$. Transmits through $1\text{ mm}$ copper with acoustic attenuation $\mathcal{T}_{\text{long}} = \frac{4 Z_A Z_{\text{metal}}}{(Z_A + Z_{\text{metal}})^2}$. | Complete electromagnetic shielding ($>130\text{ dB}$ attenuation at $1\text{ MHz}$). | Longitudinal pulse failing to penetrate a seamless Faraday cage, or decaying with transverse skin depth $\delta = \sqrt{2/(\mu_A \sigma \omega)}$. |
-| **PRED-02** | External Poynting Power Flow vs Conductor Drift | $100\%$ of delivered power flows outside wire as $\mathbf{S}_z$; drift velocity $v_d = I / (n_e e A) \approx 0.235\text{ mm/s}$ is $10^{12}\times$ slower than $c_A$; surface tilt $\theta_{\text{tilt}} \sim 10^{-7}\text{ rad}$. | Electrical energy is transported inside the metal as the kinetic momentum of charge carriers. | Proving circuit power requires continuous carrier drift, or that absorbing the external dielectric field does not extinguish load power. |
+| **PRED-01** | Mode 2 Longitudinal Faraday Cage Penetration | $-\nabla \cdot \mathbf{A} = \frac{1}{c_A^2}\partial_t \phi$; $\nabla \times \mathbf{B} \equiv 0$. Transmits through $1\text{ mm}$ copper with acoustic attenuation $\mathcal{T}_{\text{long}} = \frac{4 Z_A Z_{\text{metal}}}{(Z_A + Z_{\text{metal}})^2}$. | Complete electromagnetic shielding ($>130\text{ dB}$ attenuation at $1\text{ MHz}$). | Longitudinal pulse failing to penetrate a seamless Faraday cage, or decaying with transverse skin depth $\delta = \sqrt{2/(\mu_A \sigma \omega)}$. |
+| **PRED-02** | External Poynting Power Flow vs Conductor Drift | $100\%$ of delivered power flows outside wire as $\mathbf{S}_z$; drift velocity $v_d = I / (n_e e A) \approx 0.235\text{ mm/s}$ is $10^{12}\times$ slower than $c_A$; surface tilt $\theta_{\text{tilt}} \sim 10^{-7}\text{ rad}$. | Electrical energy transported by electron drift kinetic momentum inside conductor (as opposed to external dielectric waveguide Poynting flow, per Poynting 1884 theorem). | Observing circuit power transmission that requires continuous internal carrier kinetic drift, or establishing that absorbing/interrupting the external dielectric field volume does not extinguish load power. |
 | **PRED-03** | Universal Coaxial Birkeland Bessel Shell Ratios | Force-free Taylor state enforces fixed radii: $r_{\text{shear}}/r_1 = 0.7656$, $r_{\text{return}}/r_1 = 1.5933$, $r_{\text{outer}}/r_1 = 2.2954$. Net current at $r_2$ is identically zero ($I_{\text{enc}}(r_2) \equiv 0$). | Plasma filaments follow arbitrary empirical profiles or diffuse outward without coaxial return sheaths. | Plasma filaments lacking concentric counter-streaming return sheaths, or shell ratios deviating by $>5\%$ from Bessel roots. |
-| **PRED-04** | Periodic Plasmoid Node Spacing in Z-Pinch Jets | Helical Taylor pitch enforces periodic bead spacing along jet axis: $\lambda_z / r_{\text{core}} = 2\pi / j_{0,1} \approx 2.6127$. | Random Jeans gravitational instability fragmentation or arbitrary turbulent eddies. | Observed periodic knot spacing in collimated astrophysical jets (Herbig-Haro, solar threads) deviating from $2.61 \pm 0.1 \times r_{\text{core}}$. |
+| **PRED-04** | Periodic Plasmoid Node Spacing in Z-Pinch Jets | Helical Taylor pitch enforces periodic bead spacing along jet axis: $\lambda_z / r_{\text{core}} = 2\pi / j_{0,1} \approx 2.6127$. | MHD sausage ($m=0$) / kink instabilities, or episodic stellar accretion outflow pulses. | Observed periodic knot spacing in collimated astrophysical jets (Herbig-Haro, solar threads) deviating from $2.61 \pm 0.1 \times r_{\text{core}}$. |
 | **PRED-05** | Dynamic Poynting Inversion & Z-Pinch Runaway Scaling | Inward Poynting surge $\mathbf{S}_r = -\frac{1}{\mu_A}(E_z B_\theta)\hat{\mathbf{r}}$ triggers collapse when $I > I_{\text{crit}}$; implosion timescale scales as $\tau_{\text{collapse}} \approx \frac{\pi r_0^2}{I}\sqrt{\frac{\rho_0}{\mu_A}} \propto r_0^2 / I$. | Indefinite thermal stability governed by static Bennett equilibrium ($I^2 = 8\pi N k T / \mu_0$). | Implosion occurring below $I_{\text{crit}}$, or collapse timescale failing to scale inversely with drive current $I$. |
-| **PRED-06** | Thermal Resonant Handshake Absorption Window | Lattice waves convert into thermal agitation exclusively within the atomic nodal resonance window ($10^{12}\text{--}10^{14}\text{ Hz}$). Zero heating under sub-resonant DC/RF static strain up to $E_{\text{crit}}$. | Continuous classical absorption or ungrounded photon packet conversion. | Direct thermal heating in ideal lossless dielectrics under static DC or RF electric fields below the dielectric breakdown threshold. |
+| **PRED-06** | Thermal Resonant Handshake in Non-Polar Dielectrics | Lattice waves convert into thermal agitation exclusively within the atomic nodal resonance window ($10^{12}\text{--}10^{14}\text{ Hz}$). Non-polar crystalline dielectrics exhibit zero heating under sub-resonant DC/RF static strain up to $E_{\text{crit}}$. | Continuous classical dielectric loss or ungrounded photon packet conversion (distinct from polar dipole Debye relaxation in liquids/polymers). | Direct thermal heating in ideal lossless non-polar dielectrics under static DC or RF electric fields below the dielectric breakdown threshold. |
+| **PRED-07** | Electromagnetic Null-Shielding of Bulk Gravity | Bulk pressure flow ($-\nabla P_{\text{grav}} = \rho_A \mathbf{g}$) entrains all standing waves uniformly; extreme internal E-strain ($E \to 0.95 E_{\text{crit}}$) or saturated B-torsion yields $\Delta g / g \equiv 0$. | Speculative electro-gravity models predict anomalous thrust or weight reduction ("Biefeld–Brown" / magnetic shielding) under extreme HV or magnetic saturation. | Any reproducible, buoyancy- and corona-wind-free gravitational weight shift ($\Delta g / g > 10^{-9}$) induced by static $E$ or $B$ fields in high vacuum. |
+| **PRED-08** | Post-Pinch Longitudinal Mode-Conversion Shock | Radial Z-pinch implosion ($r \to r_{\text{min}}$) converts converging momentum into an outward longitudinal pulse ($-\nabla \cdot \mathbf{A} = \frac{1}{c_A^2}\partial_t \phi$) traversing seamless metallic chambers at $c_A$. | Standard MHD Z-pinches radiate only transverse X-rays/EMP blocked by thick conductive walls ($>150\text{ dB}$), followed by slow mechanical shockwaves at acoustic speed $v_{\text{sound}} \ll c_A$. | Failure to detect a prompt, $c_A$-timed longitudinal impulse outside a seamless Faraday chamber coincident with the peak pinch $dI/dt$ dip. |
 
 ### 7.1 Protocol for PRED-01: Shielded Longitudinal Momentum Pulses
 
-To test the physical reality of the longitudinal deformation Mode 3 ($-\nabla \cdot \mathbf{A} = \frac{1}{c_A^2}\partial_t \phi$):
-1. **Transmitter:** A rapid sub-nanosecond spark gap or high-voltage pulsed discharge ($dV/dt > 10^{12}\text{ V/s}$) is housed inside a double-walled, seamless copper Faraday enclosure ($d = 1.0\text{ mm}$, $\sigma = 5.96 \times 10^7\text{ S/m}$).
-2. **Conventional Transverse Shielding:** At test frequencies of $1\text{--}100\text{ MHz}$, the transverse skin depth in copper is $\delta_T \le 65.2\ \mu\text{m}$. The $1\text{ mm}$ wall provides over **$133\text{ dB}$** of attenuation against transverse Mode 2 radiation ($\nabla \times \mathbf{B}$).
-3. **Detection of Mode 3:** An ungrounded, shielded electro-acoustic or high-impedance capacitive probe is positioned outside the chamber. Because Mode 3 has identically zero magnetic curl ($\nabla \times \mathbf{B} \equiv 0$), it induces zero opposing surface eddy currents in the shield.
-4. **Falsification Threshold:** Detection of a sharp impulse signal propagating through the copper wall with attenuation governed strictly by mechanical lattice impedance mismatch confirms Mode 3. Failure to detect any penetrative signal above the $-133\text{ dB}$ noise floor falsifies the physical necessity of the longitudinal mode.
+To test the physical reality of the longitudinal deformation Mode 2 ($-\nabla \cdot \mathbf{A} = \frac{1}{c_A^2}\partial_t \phi$):
+1. **Transmitter:** A rapid sub-nanosecond spark gap or high-voltage pulsed discharge ($dV/dt > 10^{12}\text{ V/s}$) is housed inside a double-walled, seamless copper Faraday enclosure ($d = 1.0\text{ mm}$, $\sigma = 5.96 \times 10^7\text{ S/m}$). The internal pulser is powered by self-contained internal batteries and triggered via an optical fiber feedthrough to eliminate power cable ground loops, common-mode conduction, or shield-penetrating feedline leakage.
+2. **Conventional Transverse Shielding:** At test frequencies of $1\text{--}100\text{ MHz}$, the transverse skin depth in copper is $\delta_T \le 65.2\ \mu\text{m}$. The $1\text{ mm}$ wall provides over **$133\text{ dB}$** of attenuation against transverse Mode 5 radiation ($\nabla \times \mathbf{B}$).
+3. **Detection of Longitudinal Pulse:** An ungrounded, shielded electro-acoustic or high-impedance capacitive probe is positioned outside the chamber. Because the longitudinal mode has identically zero magnetic curl ($\nabla \times \mathbf{B} \equiv 0$), it induces zero opposing surface eddy currents in the shield.
+4. **Falsification Threshold:** Detection of a sharp impulse signal propagating through the copper wall with attenuation governed strictly by mechanical lattice impedance mismatch confirms the longitudinal mode. Failure to detect any penetrative signal above the $-133\text{ dB}$ noise floor falsifies the physical necessity of the longitudinal mode.
 
 ### 7.2 Protocol for PRED-02: Spatial Energy Flow Outside Conductors
 
@@ -429,9 +437,26 @@ To validate dynamic Poynting vector inversion against consensus quasi-static mod
 ### 7.6 Protocol for PRED-06: The Thermal Infrared Resonant Window
 
 To demonstrate that thermal agitation represents resonant cavity ringing rather than continuous classical absorption:
-1. **Target:** A lossless crystalline dielectric sample (e.g. high-purity fused silica or sapphire).
+1. **Target:** A lossless non-polar crystalline dielectric sample (e.g. high-purity fused silica or sapphire).
 2. **Energy Deposition:** The sample is irradiated with equal Poynting power density ($S = 100\text{ W/m}^2$) across four distinct spectral bands: DC electrostatic stress, RF ($10\text{ MHz}$), Mid-Infrared ($30\text{ THz}$, $\lambda = 10\ \mu\text{m}$), and Visible/UV ($600\text{ THz}$).
 3. **Criterion:** The DC and RF fields produce zero temperature rise ($\Delta T = 0.000\text{ K}$) due to elastic bound-standing-wave screening. At $30\text{ THz}$, where the wave matches the natural mechanical vibrational modes of the crystal lattice, thermal heating jumps by multiple orders of magnitude.
+
+### 7.7 Protocol for PRED-07: Electromagnetic Null-Shielding of Bulk Gravitational Flow
+
+To verify that internal standing-wave strain ($\mathbf{E}$) and rotational torsion ($\mathbf{B}$) do not decouple matter from universal bulk medium entrainment ($-\nabla P_{\text{grav}} = \rho_A \mathbf{g}$):
+1. **Apparatus:** A high-precision torsion balance or vacuum-enclosed microbalance ($10^{-9}\ g$ sensitivity) supports a solid, lossless high-permittivity non-polar dielectric block (e.g., high-purity single-crystal sapphire) between encapsulated, corona-suppressed parallel electrodes, alongside a separate saturated ferromagnetic core ($\mu_A \gg \mu_0$).
+2. **Vacuum & Electrostatic Isolation:** The entire assembly operates inside a grounded, high-vacuum chamber ($P < 10^{-6}\text{ Pa}$) with symmetric mu-metal and electrostatic Faraday guard shields to eliminate ionic wind, ambient air buoyancy, and stray image-charge forces on the chamber walls.
+3. **Stress Sweep:** Static electric strain is ramped up to $95\%$ of the dielectric's breakdown threshold ($E \to 0.95 E_{\text{crit}}$), and magnetic torsion is driven into full domain saturation.
+4. **Criterion:** Because gravitational acceleration $\mathbf{g} = -\frac{1}{\rho_A}\nabla P_{\text{grav}}$ reflects large-scale bulk flow of the continuum medium itself rather than localized cavity deformation, measured gravitational weight must remain strictly invariant ($\Delta g / g \equiv 0$ within experimental noise). Any confirmed static mass-shielding or anomalous weight reduction falsifies the universal bulk-entrainment axiom.
+
+### 7.8 Protocol for PRED-08: Post-Pinch Longitudinal Mode-Conversion Shock
+
+To unify the longitudinal momentum pulse of Section 1.4 with the dynamic Z-pinch implosion boundary of Section 6.4:
+1. **Apparatus:** A pulsed wire-array or dense plasma-focus Z-pinch discharge is housed completely inside a seamless, double-walled copper vacuum vessel ($d \ge 2.0\text{ mm}$), with all diagnostic triggers and power feeds optically or inductively decoupled to prevent ground-loop leakage.
+2. **Dual-Sensor Timing:** An internal soft X-ray diode and Rogowski coil record the exact instant of maximum radial pinch compression ($t_{\text{pinch}}$, marked by the sharp $dI/dt$ current dip). Outside the seamless copper vessel, an ungrounded, shielded electro-acoustic sensor is positioned at distance $L$ from the pinch axis.
+3. **Propagation Speed & Attenuation Criterion:** While the $2.0\text{ mm}$ copper wall attenuates transverse Mode 5 EMP radiation by $>150\text{ dB}$ and delays mechanical wall-borne acoustic shockwaves by $\Delta t_{\text{mech}} = L / v_{\text{sound}}$, the longitudinal Mode 2 shock ($-\nabla \cdot \mathbf{A}$, $\nabla \times \mathbf{B} \equiv 0$) must arrive at the external sensor at:
+   $$t_{\text{arrival}} = t_{\text{pinch}} + \frac{L}{c_A}$$
+   with amplitude governed solely by mechanical lattice impedance transmission $\mathcal{T}_{\text{long}}$. Absence of a prompt, $c_A$-timed longitudinal impulse locked to $t_{\text{pinch}}$ falsifies multi-mode Z-pinch momentum conversion.
 
 ---
 

@@ -187,11 +187,71 @@ def evaluate_predictable_6_thermal_infrared_handshake() -> Dict[str, Any]:
 
     return {
         "id": "PRED-06",
-        "title": "Thermal Infrared Frequency Handshake",
+        "title": "Thermal Infrared Frequency Handshake in Non-Polar Dielectrics",
         "resonant_frequency_range_THz": f"{f_ir_min*1e-12:.1f} - {f_ir_max*1e-12:.1f}",
         "wavelength_range_um": f"{lambda_ir_min_um:.1f} - {lambda_ir_max_um:.1f}",
         "static_regime": "Screened by dipole bound standing-wave polarization up to E_crit",
         "prediction": "Electromagnetic energy converts directly into thermal kinetic agitation exclusively within the 10^12 - 10^14 Hz nodal resonance window.",
+    }
+
+
+def evaluate_predictable_7_bulk_gravity_null_shielding() -> Dict[str, Any]:
+    """
+    Predictable 7: Electromagnetic Null-Shielding of Bulk Gravity.
+    Gravity is the universal bulk medium pressure gradient (-grad P_grav = rho_A * g)
+    carrying all localized standing waves with it equally. Internal E-strain
+    or B-torsion energy density (u_EM = 0.5*eps_A*E^2 + B^2/(2*mu_A)) produces
+    identically zero gravitational decoupling or shielding (Delta g / g == 0).
+    """
+    # High-voltage sapphire dielectric at 95% breakdown field
+    e_breakdown_sapphire = 1.0e8  # V/m (~ 100 kV/mm)
+    e_test = 0.95 * e_breakdown_sapphire
+    eps_sapphire = 10.0 * EPSILON_0  # dielectric constant ~ 10
+    u_electric = 0.5 * eps_sapphire * e_test**2  # J/m^3
+
+    # Saturated ferromagnetic core (2.0 T)
+    b_sat = 2.0  # T
+    u_magnetic = (b_sat**2) / (2.0 * MU_0)  # J/m^3
+
+    return {
+        "id": "PRED-07",
+        "title": "Electromagnetic Null-Shielding of Bulk Gravitational Flow",
+        "e_strain_field_V_m": e_test,
+        "u_electric_density_J_m3": u_electric,
+        "b_torsion_field_T": b_sat,
+        "u_magnetic_density_J_m3": u_magnetic,
+        "predicted_delta_g_over_g": 0.0,
+        "microbalance_threshold": 1.0e-9,
+        "prediction": "Extreme static E-strain (up to 0.95 E_crit) or saturated B-torsion yields identically zero weight change (Delta g / g == 0), falsifying speculative electro-gravity claims.",
+    }
+
+
+def evaluate_predictable_8_post_pinch_longitudinal_shock() -> Dict[str, Any]:
+    """
+    Predictable 8: Post-Pinch Longitudinal Mode-Conversion Shock.
+    Radial Z-pinch collapse (r -> r_min) converges lattice momentum A_r.
+    At peak pinch stagnation (sharp dI/dt dip), converging momentum converts
+    into a prompt outward longitudinal pulse (-div A = (1/c_A^2) dphi/dt)
+    propagating at c_A through seamless metallic chamber walls.
+    """
+    sensor_distance_m = 2.0  # 2 meters from pinch axis
+    t_pinch_s = 1.5e-6  # 1.5 microsecond pinch timing
+    t_arrival_longitudinal_s = t_pinch_s + (sensor_distance_m / C_0)
+
+    # Mechanical wall sound delay (v_sound ~ 4600 m/s in copper)
+    v_sound_copper = 4600.0  # m/s
+    chamber_wall_m = 2.0e-3  # 2 mm copper wall
+    t_wall_sound_delay_ns = (chamber_wall_m / v_sound_copper) * 1.0e9
+
+    return {
+        "id": "PRED-08",
+        "title": "Post-Pinch Longitudinal Mode-Conversion Shock",
+        "sensor_distance_m": sensor_distance_m,
+        "longitudinal_tof_ns": (sensor_distance_m / C_0) * 1.0e9,
+        "transverse_wall_attenuation_dB": "> 150 dB (d >= 2 mm copper)",
+        "longitudinal_arrival_time_s": t_arrival_longitudinal_s,
+        "acoustic_wall_delay_ns": t_wall_sound_delay_ns,
+        "prediction": "Radial Z-pinch stagnation emits a prompt, c_A-timed longitudinal shock pulse that traverses seamless metallic vacuum vessels coincident with the dI/dt dip.",
     }
 
 
@@ -203,6 +263,8 @@ def run_all_predictables() -> List[Dict[str, Any]]:
         evaluate_predictable_4_plasmoid_node_spacing(),
         evaluate_predictable_5_zpinch_collapse_overdrive(),
         evaluate_predictable_6_thermal_infrared_handshake(),
+        evaluate_predictable_7_bulk_gravity_null_shielding(),
+        evaluate_predictable_8_post_pinch_longitudinal_shock(),
     ]
 
 
