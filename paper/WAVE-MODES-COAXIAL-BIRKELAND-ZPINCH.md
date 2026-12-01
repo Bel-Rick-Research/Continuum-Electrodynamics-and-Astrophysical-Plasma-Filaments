@@ -4,8 +4,8 @@
 
 **Classification:** Theoretical Physics, Continuum Electrodynamics, Plasma Astrophysics  
 **Author:** Rick Drayson  
-**Date:** 1 December 2026 (Version 1.1)  
-**Status:** Foundational continuum mechanics (Revision 1.1: Added Convention vs. Physical Interpretation analysis and experimental anchors for the longitudinal momentum mode). Formulates the four fundamental deformations of the 3D dielectric lattice, coupling mechanics with standing-wave matter, Poynting energy propagation outside conductors, self-organizing fractal coaxial Birkeland currents, and the Z-pinch boundary collapse.
+**Date:** 1 December 2026 (Version 1.2)  
+**Status:** Foundational continuum mechanics (Revision 1.2: Added Section 7 with 6 definitive, falsifiable empirical predictions and laboratory challenge protocols). Formulates the four fundamental deformations of the 3D dielectric lattice, coupling mechanics with standing-wave matter, Poynting energy propagation outside conductors, self-organizing fractal coaxial Birkeland currents, dynamic Z-pinch boundary collapse, and empirical falsification criteria.
 
 ---
 
@@ -370,8 +370,74 @@ accelerating the core inward until non-linear lattice compression, nuclear repul
 
 ---
 
-## 7. Conclusion & Multi-Scale Synthesis
+## 7. Falsifiable Empirical Predictions & Challenge Protocol
+
+To ensure epistemic rigor, the mechanical lattice framework must not merely offer qualitative explanations for known phenomena, but provide sharp, quantitative, and experimentally falsifiable predictions that distinguish it from conventional Maxwell-Heaviside electrodynamics and ideal MHD.
+
+### Table 6: Summary of Empirical Predictions & Challenge Protocol
+
+| # | Phenomenon / Observable | Continuum Lattice Prediction & Formula | Consensus Expectation | Falsification Criterion (Model Break) |
+|:--|:---|:---|:---|:---|
+| **PRED-01** | Mode 3 Longitudinal Faraday Cage Penetration | $-\nabla \cdot \mathbf{A} = \frac{1}{c_A^2}\partial_t \phi$; $\nabla \times \mathbf{B} \equiv 0$. Transmits through $1\text{ mm}$ copper with acoustic attenuation $\mathcal{T}_{\text{long}} = \frac{4 Z_A Z_{\text{metal}}}{(Z_A + Z_{\text{metal}})^2}$. | Complete electromagnetic shielding ($>130\text{ dB}$ attenuation at $1\text{ MHz}$). | Longitudinal pulse failing to penetrate a seamless Faraday cage, or decaying with transverse skin depth $\delta = \sqrt{2/(\mu_A \sigma \omega)}$. |
+| **PRED-02** | External Poynting Power Flow vs Conductor Drift | $100\%$ of delivered power flows outside wire as $\mathbf{S}_z$; drift velocity $v_d = I / (n_e e A) \approx 0.235\text{ mm/s}$ is $10^{12}\times$ slower than $c_A$; surface tilt $\theta_{\text{tilt}} \sim 10^{-7}\text{ rad}$. | Electrical energy is transported inside the metal as the kinetic momentum of charge carriers. | Proving circuit power requires continuous carrier drift, or that absorbing the external dielectric field does not extinguish load power. |
+| **PRED-03** | Universal Coaxial Birkeland Bessel Shell Ratios | Force-free Taylor state enforces fixed radii: $r_{\text{shear}}/r_1 = 0.7656$, $r_{\text{return}}/r_1 = 1.5933$, $r_{\text{outer}}/r_1 = 2.2954$. Net current at $r_2$ is identically zero ($I_{\text{enc}}(r_2) \equiv 0$). | Plasma filaments follow arbitrary empirical profiles or diffuse outward without coaxial return sheaths. | Plasma filaments lacking concentric counter-streaming return sheaths, or shell ratios deviating by $>5\%$ from Bessel roots. |
+| **PRED-04** | Periodic Plasmoid Node Spacing in Z-Pinch Jets | Helical Taylor pitch enforces periodic bead spacing along jet axis: $\lambda_z / r_{\text{core}} = 2\pi / j_{0,1} \approx 2.6127$. | Random Jeans gravitational instability fragmentation or arbitrary turbulent eddies. | Observed periodic knot spacing in collimated astrophysical jets (Herbig-Haro, solar threads) deviating from $2.61 \pm 0.1 \times r_{\text{core}}$. |
+| **PRED-05** | Dynamic Poynting Inversion & Z-Pinch Runaway Scaling | Inward Poynting surge $\mathbf{S}_r = -\frac{1}{\mu_A}(E_z B_\theta)\hat{\mathbf{r}}$ triggers collapse when $I > I_{\text{crit}}$; implosion timescale scales as $\tau_{\text{collapse}} \approx \frac{\pi r_0^2}{I}\sqrt{\frac{\rho_0}{\mu_A}} \propto r_0^2 / I$. | Indefinite thermal stability governed by static Bennett equilibrium ($I^2 = 8\pi N k T / \mu_0$). | Implosion occurring below $I_{\text{crit}}$, or collapse timescale failing to scale inversely with drive current $I$. |
+| **PRED-06** | Thermal Resonant Handshake Absorption Window | Lattice waves convert into thermal agitation exclusively within the atomic nodal resonance window ($10^{12}\text{--}10^{14}\text{ Hz}$). Zero heating under sub-resonant DC/RF static strain up to $E_{\text{crit}}$. | Continuous classical absorption or ungrounded photon packet conversion. | Direct thermal heating in ideal lossless dielectrics under static DC or RF electric fields below the dielectric breakdown threshold. |
+
+### 7.1 Protocol for PRED-01: Shielded Longitudinal Momentum Pulses
+
+To test the physical reality of the longitudinal deformation Mode 3 ($-\nabla \cdot \mathbf{A} = \frac{1}{c_A^2}\partial_t \phi$):
+1. **Transmitter:** A rapid sub-nanosecond spark gap or high-voltage pulsed discharge ($dV/dt > 10^{12}\text{ V/s}$) is housed inside a double-walled, seamless copper Faraday enclosure ($d = 1.0\text{ mm}$, $\sigma = 5.96 \times 10^7\text{ S/m}$).
+2. **Conventional Transverse Shielding:** At test frequencies of $1\text{--}100\text{ MHz}$, the transverse skin depth in copper is $\delta_T \le 65.2\ \mu\text{m}$. The $1\text{ mm}$ wall provides over **$133\text{ dB}$** of attenuation against transverse Mode 2 radiation ($\nabla \times \mathbf{B}$).
+3. **Detection of Mode 3:** An ungrounded, shielded electro-acoustic or high-impedance capacitive probe is positioned outside the chamber. Because Mode 3 has identically zero magnetic curl ($\nabla \times \mathbf{B} \equiv 0$), it induces zero opposing surface eddy currents in the shield.
+4. **Falsification Threshold:** Detection of a sharp impulse signal propagating through the copper wall with attenuation governed strictly by mechanical lattice impedance mismatch confirms Mode 3. Failure to detect any penetrative signal above the $-133\text{ dB}$ noise floor falsifies the physical necessity of the longitudinal mode.
+
+### 7.2 Protocol for PRED-02: Spatial Energy Flow Outside Conductors
+
+To resolve whether electrical energy travels inside wires or in the surrounding dielectric medium:
+1. **Apparatus:** A matched coaxial transmission line ($Z_0 = 50\ \Omega$) delivers high-frequency RF power ($100\text{ MHz}$, $100\text{ W}$) from source to load.
+2. **Dielectric Jacket Absorption:** A lossy dielectric sleeve (ferrite/carbon loaded polymer) is placed around the exterior of the center conductor without contacting the metal, filling a section of the dielectric volume. If energy flows inside the copper as moving electrons, delivered power will remain largely unaffected. In the lattice model, where $100\%$ of the Poynting flux $\mathbf{S} = \frac{1}{\mu_A}(\mathbf{E} \times \mathbf{B})$ glides through the dielectric, the external jacket will absorb the bulk of the power, converting it into heat before reaching the load.
+3. **Microscopic Conductor Severance:** The central copper wire is cut transversely with a sub-micron air gap ($\Delta x \approx 100\text{ nm}$). Because the forward wave travels outside the metal at $c_A$, high-frequency displacement currents easily bridge the gap, maintaining continuous power transmission across the external space.
+
+### 7.3 Protocol for PRED-03: Coaxial Birkeland Return Sheaths
+
+To verify the universal force-free Taylor state geometry:
+1. **Laboratory & Space Probes:** Multi-point magnetic probe arrays in linear plasma discharge tubes (e.g. LAPD) and multi-spacecraft magnetometer data (THEMIS, MMS, Cluster) intersecting auroral Birkeland currents.
+2. **Quantitative Criteria:** The measured azimuthal magnetic field $B_\theta(r)$ and axial current density $J_z(r)$ must exhibit concentric zero-crossings conforming to the Bessel roots:
+   $$\frac{r_{\text{return}}}{r_{\text{core}}} = \frac{j_{1,1}}{j_{0,1}} = \frac{3.83171}{2.40483} \approx 1.5933 \pm 0.05$$
+   Furthermore, integration of the axial current density out to $r_2$ must yield net zero current: $\int_0^{r_2} J_z(r)\, 2\pi r dr \equiv 0$.
+
+### 7.4 Protocol for PRED-04: Universal Plasmoid Knot Spacing in Astrophysical Jets
+
+To test the scale-invariant pinch pitch against cosmic observations:
+1. **Observational Targets:** High-resolution interferometric images of collimated stellar jets (Herbig-Haro objects such as HH 30, HH 34, HH 111) and solar prominence threads obtained via JWST, HST, and ALMA.
+2. **Metric:** The axial separation $\Delta z$ between adjacent bright emission knots ("beads on a string") must be compared against the measured core filament radius $r_{\text{core}}$.
+3. **Criterion:** The observed ratio must cluster around the theoretical pitch constant:
+   $$\frac{\Delta z}{r_{\text{core}}} = \frac{2\pi}{2.40483} \approx 2.613$$
+   Systematic deviation from $2.61 \pm 0.1$ across diverse scales indicates breakdown of the force-free helical pinch model.
+
+### 7.5 Protocol for PRED-05: Dynamic Z-Pinch Runaway Implosion Scaling
+
+To validate dynamic Poynting vector inversion against consensus quasi-static models:
+1. **Pulsed Power Facility:** A fast capacitor bank drives current through a cylindrical gas-puff or wire-array Z-pinch with initial radius $r_0$ and linear mass density $M_{\text{line}}$.
+2. **Measurement:** Streak camera optical imaging and X-ray diode timing record the implosion trajectory $r(t)$ and total collapse time $\tau_{\text{collapse}}$.
+3. **Scaling Law:** Across sweeps of initial drive current $I$ and sheath radius $r_0$, the collapse timescale must scale strictly according to:
+   $$\tau_{\text{collapse}} \propto \frac{r_0^2}{I}$$
+   with runaway collapse occurring only when $I > I_{\text{crit}} = 2\pi r_0 \sqrt{\frac{2}{\mu_A}(P_{\text{core}} + \frac{B_{z0}^2}{2\mu_A})}$.
+
+### 7.6 Protocol for PRED-06: The Thermal Infrared Resonant Window
+
+To demonstrate that thermal agitation represents resonant cavity ringing rather than continuous classical absorption:
+1. **Target:** A lossless crystalline dielectric sample (e.g. high-purity fused silica or sapphire).
+2. **Energy Deposition:** The sample is irradiated with equal Poynting power density ($S = 100\text{ W/m}^2$) across four distinct spectral bands: DC electrostatic stress, RF ($10\text{ MHz}$), Mid-Infrared ($30\text{ THz}$, $\lambda = 10\ \mu\text{m}$), and Visible/UV ($600\text{ THz}$).
+3. **Criterion:** The DC and RF fields produce zero temperature rise ($\Delta T = 0.000\text{ K}$) due to elastic bound-standing-wave screening. At $30\text{ THz}$, where the wave matches the natural mechanical vibrational modes of the crystal lattice, thermal heating jumps by multiple orders of magnitude.
+
+---
+
+## 8. Conclusion & Multi-Scale Synthesis
 
 By grounding electrodynamics in the tangible mechanical deformations of a continuous 3D elastic-torsional lattice, we resolve the central paradoxes of classical and quantum electrodynamics without resorting to unobservable higher dimensions or action-at-a-distance.
 
 Matter does not "own" electric fields or magnetic lines; matter consists of localized, self-trapping standing-wave cavities within the lattice. Energy does not travel inside metal wires; it glides as a Poynting flux through the external dielectric space, using conductors as waveguides. In unconstrained plasma and cosmic space, this same mechanical flux organizes into counter-flowing coaxial Birkeland currents that act as self-made waveguides across twenty orders of magnitude. And when local impedance is overwhelmed by a surging axial gradient, these waveguides implode into Z-pinches—unifying the laboratory plasma discharge, the lightning stepped leader, the solar flare, and the galactic jet into a single continuous continuum mechanical principle.
+
