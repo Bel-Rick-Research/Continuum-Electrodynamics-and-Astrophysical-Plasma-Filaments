@@ -37,7 +37,7 @@ research/wave-modes-coaxial-birkeland-zpinch/
 │   ├── WAVE-MODES-COAXIAL-BIRKELAND-ZPINCH.pdf # 13-page publication-grade PDF
 │   └── generate_pdf.py                          # CommonMark + KaTeX + Brave headless compilation script
 ├── scripts/
-│   ├── wave_modes_solver.py                     # Solves the 4 continuum deformation wave modes
+│   ├── wave_modes_solver.py                     # Solves the 6 fundamental continuum wave and strain modes
 │   ├── poynting_riverbanks_solver.py            # Computes external Poynting flux vs internal drift velocity
 │   ├── birkeland_coaxial_solver.py              # Taylor state force-free Bessel solver & 21-order cosmic ladder
 │   ├── zpinch_collapse_solver.py                # Dynamic Z-pinch Bennett/Poynting collapse threshold solver
@@ -48,7 +48,7 @@ research/wave-modes-coaxial-birkeland-zpinch/
 │   ├── generate_manifest.py                     # Generates and validates SHA-256 manifest
 │   └── run_all.py                               # Master test and solver runner
 └── results/
-    ├── wave_modes_benchmark.csv                 # Mode 1-4 constitutive relations and propagation speeds
+    ├── wave_modes_benchmark.csv                 # Modes 1-6 constitutive relations, speeds, and impedances
     ├── poynting_riverbanks_benchmark.csv        # Circuit power flow, tilt angles, and drift velocity ratios
     ├── birkeland_coaxial_benchmark.csv          # Coaxial Bessel zeros and astrophysical current hierarchy
     └── zpinch_collapse_benchmark.csv            # Static balance and dynamic runaway collapse curves
@@ -58,11 +58,13 @@ research/wave-modes-coaxial-birkeland-zpinch/
 
 ## Core Continuum Mechanics & Derivation Pillars
 
-1. **Four Continuum Wave Modes:**
-   - **Mode 1 (Volumetric Strain):** $\nabla \cdot \mathbf{E} = \rho_{\text{strain}} / \varepsilon_A$, longitudinal electrostatic pressure.
-   - **Mode 2 (Rotational Lattice Torsion):** $\nabla \times \mathbf{B} = \mu_A \mathbf{J}_A + \frac{1}{c_A^2}\partial_t \mathbf{E}$, transverse electromagnetic radiation propagating at $c_A = 1/\sqrt{\mu_A \varepsilon_A}$.
-   - **Mode 3 (Longitudinal Incompressibility):** $-\nabla \cdot \mathbf{A} = \frac{1}{c_A^2}\partial_t \phi$, acoustic density-pulse / electro-gravitic coupling.
-   - **Mode 4 (Bulk Velocity Drift):** $-\nabla P_{\text{grav}} = \rho_A \mathbf{g}$, gravitational potential gradient.
+1. **Six Fundamental Continuum Lattice Modes:**
+   - **Mode 1 (Static Volumetric Strain):** $\nabla \cdot \mathbf{E} = -\rho_{\text{strain}} / \varepsilon_A$, localized compression ($-$) to rarefaction ($+$) pressure gradient.
+   - **Mode 2 (Dynamic Longitudinal Compression):** $-\nabla \cdot \mathbf{A} = \frac{1}{c_A^2}\partial_t \phi$, unattenuated push–pull wave along propagation axis ($\mathbf{k} \parallel \delta\mathbf{A}$).
+   - **Mode 3 (Steady Bulk Pressure Flow / Gravity):** $-\nabla P_{\text{grav}} = \rho_A \mathbf{g}$, hydrostatic medium gradient entraining all localized standing waves with invariant impedance $Z_A \equiv Z_0 \approx 376.73\ \Omega$.
+   - **Mode 4 (Static Lattice Torsion):** $\mathbf{B} = \nabla \times \mathbf{A}$, solenoidal constraint $\nabla \cdot \mathbf{B} = 0$, rotational vortex loops.
+   - **Mode 5 (Dynamic Transverse Shear Wave):** $\nabla \times \mathbf{B} = \mu_A \mathbf{J}_{\text{flow}} + \mu_A \varepsilon_A \partial_t \mathbf{E}$, transverse electromagnetic radiation propagating at $c_A = 1/\sqrt{\mu_A \varepsilon_A}$.
+   - **Mode 6 (Dynamic Helical Twist):** $\nabla \times \mathbf{B} = \alpha \mathbf{B}$, force-free Taylor state current columns and cosmic Birkeland filaments.
 
 2. **The "Riverbank" Principle (Poynting Flow Outside Wires):**
    - Electric power does not travel inside metal conductors as moving electron kinetic energy. Conduction electrons drift at sluggish velocities ($v_d \sim 10^{-4}\text{ m/s}$) due to tiny surface potential tilts ($\theta_{\text{tilt}} < 10^{-6}\text{ rad}$).

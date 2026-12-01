@@ -4,14 +4,14 @@
 
 **Classification:** Theoretical Physics, Continuum Electrodynamics, Plasma Astrophysics  
 **Author:** Rick Drayson  
-**Date:** 1 December 2026 (Version 1.3)  
-**Status:** Foundational continuum mechanics (Revision 1.3: Expanded complete 6-mode continuum lattice symmetry; added PRED-07 and PRED-08; refined consensus comparisons and experimental challenge protocols). Formulates the fundamental deformations of the 3D dielectric lattice, coupling mechanics with standing-wave matter, Poynting energy propagation outside conductors, self-organizing fractal coaxial Birkeland currents, dynamic Z-pinch boundary collapse, and empirical falsification criteria.
+**Date:** 1 December 2026 (Version 1.4)  
+**Status:** Foundational continuum mechanics (Revision 1.4: Unified all sections, operators, solvers, and tests to the complete 6-mode continuum lattice symmetry; harmonized mode numbering across compressional and rotational/shear triads; eliminated legacy 4-deformation references; verified against PRED-01 through PRED-08). Formulates the fundamental modes of the 3D dielectric lattice, coupling mechanics with standing-wave matter, Poynting energy propagation outside conductors, self-organizing fractal coaxial Birkeland currents, dynamic Z-pinch boundary collapse, and empirical falsification criteria.
 
 ---
 
 ## Purpose Statement
 
-This paper formulates a strictly three-dimensional, visual, and mechanical framework in which classical electrodynamic and gravitational phenomena arise directly from standing-wave topologies and four fundamental deformations of a continuous, elastic-torsional continuum lattice: volumetric compression-rarefaction ($\nabla \cdot \mathbf{E}$), rotational lattice torsion ($\nabla \times \mathbf{B}$), longitudinal momentum divergence ($-\nabla \cdot \mathbf{A}$), and steady bulk pressure flow ($-\nabla P_{\text{grav}}$).
+This paper formulates a strictly three-dimensional, visual, and mechanical framework in which classical electrodynamic and gravitational phenomena arise directly from standing-wave topologies and six fundamental modes of a continuous, elastic-torsional continuum lattice: three compressional modes (static volumetric strain $\nabla \cdot \mathbf{E}$, dynamic longitudinal compression $-\nabla \cdot \mathbf{A}$, and steady bulk pressure flow $-\nabla P_{\text{grav}}$) and three rotational/shear modes (static lattice torsion $\nabla \times \mathbf{A}$, dynamic transverse shear wave $\nabla \times \mathbf{B} = \mu_A \varepsilon_A \partial_t \mathbf{E}$, and dynamic helical twist $\nabla \times \mathbf{B} = \alpha \mathbf{B}$).
 
 By correcting the historical sign inversion between charge excess (compression) and deficit (rarefaction), we demonstrate how bound standing waves selectively couple to torsional modes while blocking static compression gradients until dielectric breakdown occurs. Furthermore, we establish that electrical energy propagates outside conductive "riverbanks" at local wave speed $c_A$ via the Poynting flux ($\mathbf{S} = \frac{1}{\mu_A}\mathbf{E} \times \mathbf{B}$), relegating slow electron drift ($\sim\text{mm/s}$) to a lossy boundary-coupling byproduct. In unconstrained media, restoring flows self-organize into self-carved plasma channels and scale-invariant, counter-rotating coaxial filaments (Birkeland currents). Finally, we derive the dynamic boundary condition where an inward-surging Poynting flux overcomes local medium impedance ($Z_A$) and core restoring stiffness, triggering a catastrophic radial Z-pinch implosion.
 
@@ -41,19 +41,22 @@ By correcting the historical sign inversion between charge excess (compression) 
 
 ## Abstract
 
-Classical field equations accurately describe electromagnetic and gravitational observations, yet modern abstract interpretations frequently obscure the underlying three-dimensional mechanical processes of the physical medium. In this paper, we formulate a strictly three-dimensional, visual, and mechanical framework in which all physical phenomena arise from standing-wave topologies and four fundamental deformations of a continuous, elastic-torsional lattice: volumetric compression-rarefaction ($\nabla \cdot \mathbf{E}$), rotational lattice torsion ($\nabla \times \mathbf{B}$), longitudinal momentum divergence ($-\nabla \cdot \mathbf{A}$), and steady bulk pressure flow ($-\nabla P_{\text{grav}}$).
+Classical field equations accurately describe electromagnetic and gravitational observations, yet modern abstract interpretations frequently obscure the underlying three-dimensional mechanical processes of the physical medium. In this paper, we formulate a strictly three-dimensional, visual, and mechanical framework in which all physical phenomena arise from standing-wave topologies and six fundamental wave and strain modes of a continuous, elastic-torsional lattice, organized into conjugate compressional and rotational/torsional triads: static volumetric strain ($\nabla \cdot \mathbf{E}$), dynamic longitudinal compression ($-\nabla \cdot \mathbf{A}$), steady bulk pressure flow ($-\nabla P_{\text{grav}}$), static lattice torsion ($\nabla \times \mathbf{A}$), dynamic transverse shear waves ($\nabla \times \mathbf{B} = \mu_A \varepsilon_A \partial_t \mathbf{E}$), and dynamic helical twist ($\nabla \times \mathbf{B} = \alpha \mathbf{B}$).
 
 By correcting the historical sign inversion between charge excess (compression) and deficit (rarefaction), we demonstrate how bound standing waves selectively couple to torsional modes while blocking static compression gradients until dielectric breakdown occurs. Furthermore, we show that energy propagates outside conductive "riverbanks" at local wave speed $c_A$ via the Poynting flux ($\mathbf{S} = \frac{1}{\mu_A}\mathbf{E} \times \mathbf{B}$), relegating slow electron drift ($\sim\text{mm/s}$) to a lossy skin-coupling byproduct. In unconstrained media, restoring flows self-organize into self-carved plasma channels and scale-invariant, counter-rotating coaxial filaments (Birkeland currents). Finally, we establish the boundary condition where a surging inward Poynting flux overcomes local medium impedance ($Z_A$) and core restoring stiffness, driving a radial Z-pinch implosion.
 
 ---
 
-## 1. The 3D Lattice and Its Four Fundamental Deformations
+## 1. The 3D Lattice and Its Six Fundamental Modes
 
 To keep physical theory anchored to tangible cause-and-effect, we dispense with unobservable higher-dimensional abstractions and treat physical space as a continuous, three-dimensional elastic and torsional medium—hereafter referred to as the 3D lattice. Within this medium, persistent matter consists of localized, self-sustaining standing-wave cavities, while all forces and energy transfers represent real mechanical strains, twists, or bulk flows propagating through the lattice.
 
-Every interaction between standing waves and the surrounding medium reduces to four distinct, three-dimensional lattice deformations:
+While elementary electrodynamics and classical field theories historically collapsed these phenomena into fewer aggregate categories (often grouping static and dynamic, or positive and negative aspects), strict 3D continuum mechanics reveals that every interaction between standing waves and the medium reduces to six distinct, fundamental wave and strain modes—organized into two conjugate triads (three compressional and three rotational/torsional):
 
-### 1.1 Volumetric Strain: Compression, Rarefaction, and the $\nabla \cdot \mathbf{E}$ Slope
+- **Compressional Triad:** Static Volumetric Strain (Mode 1), Dynamic Longitudinal Compression (Mode 2), and Steady Bulk Pressure Flow / Gravity (Mode 3).
+- **Rotational / Shear Triad:** Static Lattice Torsion (Mode 4), Dynamic Transverse Shear Waves (Mode 5), and Dynamic Helical / Torsional Twist (Mode 6).
+
+### 1.1 Volumetric Strain: Compression, Rarefaction, and the $\nabla \cdot \mathbf{E}$ Slope (Mode 1)
 
 The divergence of the electric field ($\nabla \cdot \mathbf{E}$) measures static volumetric strain—localized squeezing or stretching—within the 3D lattice. Historically, Benjamin Franklin's arbitrary assignment of positive ($+$) and negative ($-$) labels inverted the physical pressure polarity of electrical systems:
 
@@ -76,7 +79,7 @@ Operationally, the conventional sign convention remains entirely untouched:
 
 The distinction between convention and physical interpretation is analogous to the historical transition from the caloric fluid model of heat to the kinetic theory of gases. The adoption of kinetic theory did not alter the measured heat capacities, thermal conductivities, or boiling points of substances; it replaced an unobservable weightless fluid with the mechanical kinetic motion of atoms. Similarly, recognizing that negative charge corresponds to lattice compression and positive charge to lattice rarefaction changes zero operational formulas, but eliminates the conceptual abstraction of "two opposing types of mystical fluid" in favor of a single continuous elastic medium undergoing localized compression or structural tension.
 
-### 1.3 Rotational Inertia: Lattice Torsion ($\nabla \times \mathbf{B}$)
+### 1.3 Rotational Inertia: Static Lattice Torsion (Mode 4: $\nabla \times \mathbf{A}$)
 
 Whereas $\mathbf{E}$ represents linear compression and stretching, the magnetic field ($\mathbf{B} = \nabla \times \mathbf{A}$) represents rotational twist (torsion) within the lattice itself. Whenever a compression gradient moves or collapses, the rotational inertia of the surrounding medium resists sudden shear, curling into closed azimuthal vortex loops around the axis of flow:
 $$\nabla \times \mathbf{B} = \mu_A \mathbf{J} + \mu_A \varepsilon_A \frac{\partial \mathbf{E}}{\partial t}$$
@@ -84,7 +87,7 @@ $$\nabla \times \mathbf{B} = \mu_A \mathbf{J} + \mu_A \varepsilon_A \frac{\parti
 Because a continuous elastic lattice cannot terminate a twist abruptly in mid-space, torsional loops must always close upon themselves, giving rise directly to the solenoidal constraint:
 $$\nabla \cdot \mathbf{B} = 0$$
 
-### 1.4 Longitudinal Momentum Pulses ($-\nabla \cdot \mathbf{A}$)
+### 1.4 Dynamic Longitudinal Momentum Pulses (Mode 2: $-\nabla \cdot \mathbf{A}$)
 
 In standard textbook treatments, the magnetic vector potential $\mathbf{A}$ is routinely stripped of physical meaning through arbitrary gauge choices ($\nabla \cdot \mathbf{A} = 0$). In a real 3D mechanical medium, however, $\mathbf{A}$ represents the local linear momentum density (drift velocity) of the lattice itself. Taking the negative divergence ($-\nabla \cdot \mathbf{A}$) measures the net rate at which lattice momentum converges into a volume—producing bulk longitudinal compression:
 $$-\nabla \cdot \mathbf{A} = \frac{1}{c_A^2}\frac{\partial \phi}{\partial t}$$
@@ -100,15 +103,15 @@ In classical Maxwell-Heaviside electrodynamics, source-free radiation is restric
 1. **Anomalous Axial Wire Ruptures (Ampère Longitudinal Tension):**
    In high-current pulsed wire-explosion experiments (conducted systematically by Graneau, Nasilowski, and modern pulsed-power laboratories), thin metallic wires subjected to sub-microsecond capacitor bank discharges consistently fracture transversely into discrete solid segments ("beads") before significant thermal vaporization occurs. The standard Lorentz force $\mathbf{F} = q(\mathbf{v} \times \mathbf{B})$ predicts purely inward radial pinch compression ($B_\theta$) and zero axial force along the conductor length ($F_z \equiv 0$). It is physically incapable of causing tensile fracture along the wire axis. The observed brittle tensile fragmentation requires a strong axial tension gradient along the current flow, corresponding directly to the longitudinal lattice momentum divergence $-\nabla(\mathbf{v} \cdot \mathbf{A}) \propto \partial_t \mathbf{A}_\parallel$.
 2. **Shielded Electro-Acoustic Impulse Penetration:**
-   When a rapid high-voltage discharge or spark breakdown occurs inside a continuous, seamless metallic Faraday shield, transverse electromagnetic waves (Mode 2) are attenuated exponentially by induced surface eddy currents ($\nabla \times \mathbf{B} \neq 0$) according to the skin depth $\delta_T = \sqrt{2/(\mu_A \sigma \omega)}$ (typically exceeding $100\text{ dB}$ attenuation at radio frequencies). Yet shielded electro-acoustic sensors outside the cage routinely register sharp, unattenuated longitudinal impulse signals coincident with the discharge. Because the longitudinal mode has identically zero magnetic curl ($\nabla \times \mathbf{B} \equiv 0$), it induces zero opposing surface eddy currents in the metallic shield. The pulse propagates directly through the lattice of the conductor, attenuated only by the mechanical acoustic boundary impedance mismatch:
+   When a rapid high-voltage discharge or spark breakdown occurs inside a continuous, seamless metallic Faraday shield, transverse electromagnetic waves (Mode 5) are attenuated exponentially by induced surface eddy currents ($\nabla \times \mathbf{B} \neq 0$) according to the skin depth $\delta_T = \sqrt{2/(\mu_A \sigma \omega)}$ (typically exceeding $100\text{ dB}$ attenuation at radio frequencies). Yet shielded electro-acoustic sensors outside the cage routinely register sharp, unattenuated longitudinal impulse signals coincident with the discharge. Because the longitudinal mode has identically zero magnetic curl ($\nabla \times \mathbf{B} \equiv 0$), it induces zero opposing surface eddy currents in the metallic shield. The pulse propagates directly through the lattice of the conductor, attenuated only by the mechanical acoustic boundary impedance mismatch:
    $$\mathcal{T}_{\text{long}} = \frac{4 Z_A Z_{\text{metal}}}{(Z_A + Z_{\text{metal}})^2}$$
    rather than the exponential electromagnetic skin effect.
 
 These experimental anomalies demonstrate that the longitudinal momentum pulse $-\nabla \cdot \mathbf{A}$ is not a mathematical artifact or redundant gauge freedom, but an indispensable physical mechanism of momentum conservation in a continuous 3D elastic medium.
 
-### 1.6 Universal Bulk Pressure Flow: Gravity ($-\nabla P_{\text{grav}}$)
+### 1.6 Universal Bulk Pressure Flow: Gravity (Mode 3: $-\nabla P_{\text{grav}}$)
 
-The fourth deformation is not an internal oscillatory shear or localized dipole strain, but a steady, large-scale bulk pressure gradient ($-\nabla P_{\text{grav}}$) flowing from high pressure to low pressure across the medium:
+The third compressional mode (Mode 3, and foundational gravitational deformation) is not an internal oscillatory shear or localized dipole strain, but a steady, large-scale bulk pressure gradient ($-\nabla P_{\text{grav}}$) flowing from high pressure to low pressure across the medium:
 $$\mathbf{g} = -\frac{1}{\rho_A}\nabla P_{\text{grav}}$$
 
 Alongside this pressure gradient, local medium compression scales both magnetic permeability $\mu_A(\mathbf{x})$ and dielectric permittivity $\varepsilon_A(\mathbf{x})$ in lockstep, slowing the local wave propagation speed:
@@ -120,7 +123,7 @@ Because every material particle is a localized standing wave composed of the lat
 
 ### 1.7 Complete Six-Mode Continuum Lattice Symmetry
 
-The four deformation categories manifest dynamically as six distinct physical wave and strain modes through a strict 3D continuum mechanical symmetry—three compressional modes and three rotational/torsional modes:
+The complete set of six fundamental continuum lattice modes is organized by 3D continuum mechanical symmetry into two conjugate triads—three compressional modes and three rotational/torsional modes:
 
 ### Table 1: Six Fundamental Modes of the 3D Continuum Lattice
 
@@ -300,16 +303,17 @@ The instant local impedance support collapses, the concentric coaxial cylinders 
 1. **Runaway Geometric Amplification:** Because azimuthal torsion around a current $I$ scales inversely with radius ($B_\theta = \frac{\mu_A I}{2\pi r}$), halving the filament's radius quadruples the inward pinch pressure:
    $$P_{\text{pinch}}(r) = \frac{\mu_A I^2}{8\pi^2 r^2} \propto \frac{1}{r^2}$$
    Once initiated, the collapse accelerates nonlinearly until the coaxial shells crush together at the core.
-2. **Conversion Into All Four Lattice Modes:** At maximum radial compression, the kinetic and torsional energy stored across the collapsing coaxial volume converts abruptly into intense localized bursts across every deformation mode defined in Section 1:
-   - **Thermal & Transverse Radiation Burst:** Extreme compression agitates trapped standing waves far beyond the thermal infrared window into intense optical, ultraviolet, and X-ray emission.
-   - **Longitudinal Momentum Shock ($-\nabla \cdot \mathbf{A}$):** The sudden deceleration of converging radial momentum launches a sharp, high-amplitude longitudinal compression pulse outward through the surrounding 3D lattice.
-   - **Double-Layer Snap-Back & Axial Jets:** Where the pinched core momentarily chokes off axial flow, an explosive potential steepness (electric double layer) forms across the pinch neck, accelerating collimated beams of standing-wave carriers along the $z$-axis while ejecting helical plasma rings outward.
+2. **Conversion Across All Six Lattice Modes:** At maximum radial compression, the kinetic and torsional energy stored across the collapsing coaxial volume converts abruptly into intense localized bursts across every fundamental lattice mode defined in Section 1:
+   - **Static Volumetric Breakdown & Transverse Shear Burst (Modes 1 & 5):** Extreme compression agitates trapped standing waves beyond the dielectric breakdown limit ($E_{\text{crit}}$), radiating intense transverse electromagnetic emission ($\nabla \times \mathbf{B} = \mu_A \varepsilon_A \partial_t \mathbf{E}$) spanning optical, ultraviolet, and hard X-ray bands.
+   - **Longitudinal Momentum Shock (Mode 2):** Sudden deceleration of converging radial lattice momentum launches a sharp, high-amplitude longitudinal compression shock ($-\nabla \cdot \mathbf{A} = \frac{1}{c_A^2}\partial_t \phi$, $\nabla \times \mathbf{B} \equiv 0$) outward through surrounding media and shielding.
+   - **Bulk Medium Momentum Impulse (Mode 3):** Massive localized density redistribution imparts a transient bulk pressure impulse ($-\nabla P_{\text{grav}} = \rho_A \mathbf{g}$).
+   - **Remanent Torsion & Helical Plasmoid Ejection (Modes 4 & 6):** Unwinding azimuthal magnetic torsion ($\mathbf{B} = \nabla \times \mathbf{A}$) drives dynamic helical twist waves ($\nabla \times \mathbf{B} = \alpha \mathbf{B}$), accelerating collimated axial plasma jets and relativistic particle beams along the pinch neck.
 
 ### 5.4 Synthesis: From Gentle Strain to Catastrophic Collapse
 
 Taken together, Sections 1 through 5 establish a complete, strictly three-dimensional mechanical lifecycle for how energy and matter interact within the physical lattice:
 
-1. **Deformation:** All interactions begin as concrete 3D strains ($\nabla \cdot \mathbf{E}$), twists ($\nabla \times \mathbf{B}$), longitudinal momentum pulses ($-\nabla \cdot \mathbf{A}$), or bulk pressure gradients ($-\nabla P_{\text{grav}}$).
+1. **Deformation:** All interactions begin as concrete 3D lattice modes—the compressional triad (static strain $\nabla \cdot \mathbf{E}$, dynamic longitudinal pulse $-\nabla \cdot \mathbf{A}$, bulk gravitational flow $-\nabla P_{\text{grav}}$) and the rotational/shear triad (static torsion $\nabla \times \mathbf{A}$, dynamic transverse wave $\nabla \times \mathbf{B} = \mu_A \varepsilon_A \partial_t \mathbf{E}$, dynamic helical twist $\nabla \times \mathbf{B} = \alpha \mathbf{B}$).
 2. **Coupling:** Standing waves selectively engage lattice torsion, screen static strain up to dielectric breakdown ($E_{\text{crit}}$), and absorb dynamic oscillations at thermal frequencies.
 3. **Guidance:** Restoring Poynting flux propagates at $c_A$ along pre-existing metallic riverbanks, carves its own ionized plasma channels in gas, or travels guide-free through vacuum displacement.
 4. **Self-Organization:** Unconstrained flows braid into scale-invariant, counter-flowing coaxial Birkeland cylinders that serve as self-contained waveguides.
@@ -330,13 +334,22 @@ Taken together, Sections 1 through 5 establish a complete, strictly three-dimens
 
 To provide a concrete foundation for laboratory testing and computer simulation, we summarize the governing mathematical relations across all five sections:
 
-### 6.1 The Four Lattice Wave Operators
+### 6.1 The Six Continuum Lattice Mode Operators
 
-The dynamic state of the 3D elastic-torsional continuum lattice is completely specified by the scalar compression potential $\phi(\mathbf{x}, t)$ and the vector momentum potential $\mathbf{A}(\mathbf{x}, t)$:
-$$\nabla^2 \phi - \frac{1}{c_A^2}\frac{\partial^2 \phi}{\partial t^2} = -\frac{\rho_{\text{strain}}}{\varepsilon_A}$$
-$$\nabla^2 \mathbf{A} - \frac{1}{c_A^2}\frac{\partial^2 \mathbf{A}}{\partial t^2} = -\mu_A \mathbf{J}_{\text{flow}}$$
-with the continuous longitudinal momentum divergence relation:
-$$\mathcal{S}_{\text{long}} \equiv -\nabla \cdot \mathbf{A} = \frac{1}{c_A^2}\frac{\partial \phi}{\partial t}$$
+The complete physical state of the 3D elastic-torsional continuum lattice is governed by the scalar compression potential $\phi(\mathbf{x}, t)$ and the vector momentum potential $\mathbf{A}(\mathbf{x}, t)$, generating the governing operators for all six fundamental modes:
+
+1. **Mode 1 (Static Volumetric Strain):**
+   $$\nabla \cdot \mathbf{E} = -\frac{\rho_{\text{strain}}}{\varepsilon_A}, \quad \mathbf{E} = -\nabla \phi$$
+2. **Mode 2 (Dynamic Longitudinal Compression):**
+   $$\mathcal{S}_{\text{long}} \equiv -\nabla \cdot \mathbf{A} = \frac{1}{c_A^2}\frac{\partial \phi}{\partial t}, \quad \nabla^2 \phi - \frac{1}{c_A^2}\frac{\partial^2 \phi}{\partial t^2} = -\frac{\rho_{\text{strain}}}{\varepsilon_A}$$
+3. **Mode 3 (Steady Bulk Pressure Flow / Gravity):**
+   $$-\nabla P_{\text{grav}} = \rho_A \mathbf{g}, \quad c_A(\mathbf{x}) = \frac{c_0}{n(\mathbf{x})}, \quad Z_A \equiv Z_0 \approx 376.73\ \Omega$$
+4. **Mode 4 (Static Lattice Torsion):**
+   $$\mathbf{B} = \nabla \times \mathbf{A}, \quad \nabla \cdot \mathbf{B} = 0$$
+5. **Mode 5 (Dynamic Transverse Shear Wave):**
+   $$\nabla \times \mathbf{B} = \mu_A \mathbf{J}_{\text{flow}} + \mu_A \varepsilon_A \frac{\partial \mathbf{E}}{\partial t}, \quad \nabla^2 \mathbf{A} - \frac{1}{c_A^2}\frac{\partial^2 \mathbf{A}}{\partial t^2} = -\mu_A \mathbf{J}_{\text{flow}}$$
+6. **Mode 6 (Dynamic Helical / Torsional Twist Wave):**
+   $$\nabla \times \mathbf{B} = \alpha \mathbf{B}, \quad \frac{\partial^2 \theta}{\partial t^2} = v_{\text{torsion}}^2 \frac{\partial^2 \theta}{\partial z^2}$$
 
 ### 6.2 External Poynting Flow vs. Conductor Drift
 

@@ -10,7 +10,7 @@ This ledger tracks the formal boundary tickets for the continuum electrodynamic 
 
 | Ticket ID | Title | Physical Scope | Epistemic Status | Solver / Test Implementation |
 |:---|:---|:---|:---:|:---|
-| **`TICKET-01`** | Four-Mode Continuum Wave Operator & Longitudinal Gauge Coupling | $\nabla \cdot \mathbf{E}, \nabla \times \mathbf{B}, -\nabla \cdot \mathbf{A}, -\nabla P_{\text{grav}}$ | `DERIVED FROM AXIOMS` | `wave_modes_solver.py`, `test_wave_modes.py` |
+| **`TICKET-01`** | Six-Mode Continuum Wave Operators & Complete Lattice Symmetry | Modes 1–6 ($\nabla \cdot \mathbf{E}, -\nabla \cdot \mathbf{A}, -\nabla P_{\text{grav}}, \nabla \times \mathbf{A}, \nabla \times \mathbf{B}, \alpha \mathbf{B}$) | `DERIVED FROM AXIOMS` | `wave_modes_solver.py`, `test_wave_modes.py` |
 | **`TICKET-02`** | External Poynting Transport vs Surface Tilt & Electron Drift Ratio | $S_z$ outside wire vs $v_d \sim 10^{-4}\text{ m/s}$ | `DERIVED FROM AXIOMS` | `poynting_riverbanks_solver.py`, `test_poynting_riverbanks.py` |
 | **`TICKET-03`** | Force-Free Helical Bessel Equilibrium & Coaxial Counter-Flow | $\nabla \times \mathbf{B} = \alpha \mathbf{B}$, $J_0, J_1$ zeros | `DERIVED FROM AXIOMS` | `birkeland_coaxial_solver.py`, `test_birkeland_coaxial.py` |
 | **`TICKET-04`** | Dynamic Z-Pinch Overdrive & Radial Poynting Surge Collapse | Inward $S_r$, $P \propto 1/r^2$ runaway | `DERIVED FROM AXIOMS` | `zpinch_collapse_solver.py`, `test_zpinch_collapse.py` |
@@ -19,16 +19,20 @@ This ledger tracks the formal boundary tickets for the continuum electrodynamic 
 
 ---
 
-## TICKET-01: Four-Mode Continuum Wave Operator & Longitudinal Gauge Coupling
+## TICKET-01: Six-Mode Continuum Wave Operators & Complete Lattice Symmetry
 
-- **Physical Challenge:** Standard electrodynamics treats the magnetic vector potential $\mathbf{A}$ as an unphysical gauge degree of freedom and sets $\nabla \cdot \mathbf{A} = 0$ (Coulomb gauge). In a 3D elastic-torsional continuum lattice, $\mathbf{A}$ represents real lattice linear momentum density.
+- **Physical Challenge:** Standard electrodynamics treats the magnetic vector potential $\mathbf{A}$ as an unphysical gauge degree of freedom and sets $\nabla \cdot \mathbf{A} = 0$ (Coulomb gauge), collapsing real continuum strain into abstract fields. In a 3D elastic-torsional continuum lattice, physical actions organize into six fundamental modes (three compressional, three rotational/torsional).
 - **Continuum Formulation:**
-  1. The scalar compression potential $\phi(\mathbf{x}, t)$ and vector momentum potential $\mathbf{A}(\mathbf{x}, t)$ satisfy coupled hyperbolic wave equations:
-     $$\nabla^2 \phi - \frac{1}{c_A^2}\frac{\partial^2 \phi}{\partial t^2} = -\frac{\rho_{\text{strain}}}{\varepsilon_A}$$
-     $$\nabla^2 \mathbf{A} - \frac{1}{c_A^2}\frac{\partial^2 \mathbf{A}}{\partial t^2} = -\mu_A \mathbf{J}_{\text{flow}}$$
-  2. The Lorenz condition is not a computational convention, but the physical continuity equation of lattice momentum divergence:
+  1. The scalar compression potential $\phi(\mathbf{x}, t)$ and vector momentum potential $\mathbf{A}(\mathbf{x}, t)$ generate governing equations across both triads:
+     - **Mode 1 (Static Volumetric Strain):** $\nabla \cdot \mathbf{E} = -\rho_{\text{strain}} / \varepsilon_A$, $\mathbf{E} = -\nabla \phi$.
+     - **Mode 2 (Dynamic Longitudinal Compression):** $\mathcal{S}_{\text{long}} \equiv -\nabla \cdot \mathbf{A} = \frac{1}{c_A^2} \frac{\partial \phi}{\partial t}$, with wave operator $\nabla^2 \phi - \frac{1}{c_A^2}\partial_t^2 \phi = -\rho_{\text{strain}}/\varepsilon_A$.
+     - **Mode 3 (Steady Bulk Pressure Flow):** $-\nabla P_{\text{grav}} = \rho_A \mathbf{g}$, where $c_A(\mathbf{x}) = c_0/n(\mathbf{x})$ and $Z_A \equiv Z_0 \approx 376.73\ \Omega$.
+     - **Mode 4 (Static Lattice Torsion):** $\mathbf{B} = \nabla \times \mathbf{A}$, $\nabla \cdot \mathbf{B} = 0$.
+     - **Mode 5 (Dynamic Transverse Shear Wave):** $\nabla \times \mathbf{B} = \mu_A \mathbf{J}_{\text{flow}} + \mu_A \varepsilon_A \partial_t \mathbf{E}$, with wave operator $\nabla^2 \mathbf{A} - \frac{1}{c_A^2}\partial_t^2 \mathbf{A} = -\mu_A \mathbf{J}_{\text{flow}}$.
+     - **Mode 6 (Dynamic Helical Twist):** $\nabla \times \mathbf{B} = \alpha \mathbf{B}$, $\partial_t^2 \theta = v_{\text{torsion}}^2 \partial_z^2 \theta$.
+  2. The Lorenz condition is not a computational convention, but the physical continuity equation of lattice momentum divergence (Mode 2):
      $$\mathcal{S}_{\text{long}} \equiv -\nabla \cdot \mathbf{A} = \frac{1}{c_A^2}\frac{\partial \phi}{\partial t}$$
-  3. Unlike transverse electromagnetic waves ($\mathbf{E} \perp \mathbf{B}$), which excite surface currents and reflect off conductive shields, longitudinal momentum waves ($-\nabla \cdot \mathbf{A} \neq 0$) compress the lattice along the direction of propagation, allowing penetration through Faraday cages to couple into internal standing-wave cavities.
+  3. Unlike transverse electromagnetic waves ($\mathbf{E} \perp \mathbf{B}$, Mode 5), which excite surface currents and reflect off conductive shields, longitudinal momentum waves ($-\nabla \cdot \mathbf{A} \neq 0$, Mode 2) compress the lattice along the direction of propagation, allowing penetration through Faraday cages to couple into internal standing-wave cavities.
 - **Boundary Limitation / Calibration Constraint:** The coupling efficiency between a propagating longitudinal lattice compression wave ($-\nabla \cdot \mathbf{A}$) and an internal atomic standing-wave cavity (along with the exact mechanical acoustic impedance $Z_{\text{metal}}$ of the lattice inside condensed matter versus bulk phonon impedance) remains an empirical calibration boundary to be resolved via Protocol PRED-01.
 - **Status:** `DERIVED FROM AXIOMS`. Verified in `wave_modes_solver.py` and `test_wave_modes.py`.
 

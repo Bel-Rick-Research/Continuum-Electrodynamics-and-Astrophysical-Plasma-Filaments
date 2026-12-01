@@ -30,15 +30,17 @@ class TestWaveModes(unittest.TestCase):
         z_calc = math.sqrt(wms.MU_0 / wms.EPSILON_0)
         self.assertAlmostEqual(z_calc, 376.7303, places=2)
 
-    def test_four_modes_evaluated(self) -> None:
-        """Verify that all four fundamental lattice deformations are present."""
+    def test_six_modes_evaluated(self) -> None:
+        """Verify that all six fundamental lattice modes are present."""
         modes = wms.evaluate_wave_modes()
-        self.assertEqual(len(modes), 4)
+        self.assertEqual(len(modes), 6)
         operators = {m["operator"] for m in modes}
         self.assertIn("div E", operators)
-        self.assertIn("curl B", operators)
         self.assertIn("-div A", operators)
         self.assertIn("-grad P_grav", operators)
+        self.assertIn("curl A", operators)
+        self.assertIn("curl B", operators)
+        self.assertIn("curl B = alpha B", operators)
 
     def test_longitudinal_continuity_relation(self) -> None:
         """Verify that longitudinal divergence satisfies -div A = (1/c^2) dphi/dt."""
