@@ -1,5 +1,10 @@
 # Wave Modes, Coaxial Birkeland Currents, and Z-Pinch Collapse in a Three-Dimensional Continuum Lattice (Paper 5)
 
+<!-- research-program-navigation -->
+**Research program:** [Roadmap](https://github.com/Bel-Rick-Research/Research-Roadmap) | [Physics](https://github.com/Bel-Rick-Research/Physics) | Continuum physics series (provisional name), Paper 5  
+**Previous:** [Paper 4](https://github.com/Bel-Rick-Research/unified-aetheric-spectroscopy) | **Next:** Not yet specified
+<!-- /research-program-navigation -->
+
 ## Research Overview & Verification Suite
 
 This repository module contains the complete manuscript, mathematical derivations, verification test suite, numerical solvers, benchmark tables, and build pipeline for Paper 5 of the continuum electrodynamics research program.
